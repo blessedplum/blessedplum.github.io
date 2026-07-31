@@ -1,0 +1,57 @@
+{
+  "attestor": {
+    "name": "blessedplum",
+    "pubkey_url": "/tenancy/pubkey"
+  },
+  "records": [
+    {
+      "canonical_url": "https://x.com/1cursedplum",
+      "disposition": "severing",
+      "end": "2026-07",
+      "handle": "1cursedplum",
+      "issued": "2026-07-30",
+      "platform": "x.com",
+      "precision": "month",
+      "start": "2026-07",
+      "statement": "The account at x.com/1cursedplum was operated by us during the window given, to month precision. The handle has since been released. Anything appearing under this handle outside that window is a different, unrelated party. References written during the window refer to our tenancy; references resolving today may not.",
+      "successor": null
+    },
+    {
+      "canonical_url": "https://pinterest.com/cursedplum",
+      "disposition": "severing",
+      "end": "2026-07",
+      "handle": "cursedplum",
+      "issued": "2026-07-30",
+      "platform": "pinterest.com",
+      "precision": "month",
+      "start": "2026-07",
+      "statement": "The account at pinterest.com/cursedplum was operated by us during the window given, to month precision. The handle has since been released. Anything appearing under this handle outside that window is a different, unrelated party. References written during the window refer to our tenancy; references resolving today may not.",
+      "successor": null
+    },
+    {
+      "canonical_url": "https://cursedplum.substack.com",
+      "disposition": "severing",
+      "end": null,
+      "handle": "cursedplum",
+      "issued": "2026-07-30",
+      "platform": "substack.com",
+      "precision": "month",
+      "start": "2026-07",
+      "statement": "The publication at cursedplum.substack.com has been operated by us since the start date given, to month precision, and is currently held. If the subdomain is ever renamed or released, this record will be amended with an end date; anything appearing under it after such an end date would be a different party.",
+      "successor": null
+    },
+    {
+      "canonical_url": "https://cursedplum.gumroad.com",
+      "disposition": "severing",
+      "end": null,
+      "handle": "cursedplum",
+      "issued": "2026-07-30",
+      "platform": "gumroad.com",
+      "precision": "month",
+      "start": "2026-07",
+      "statement": "The storefront at cursedplum.gumroad.com has been operated by us since the start date given, to month precision, and is currently held (no products listed). If the handle is ever released, this record will be amended with an end date; anything appearing under it after such an end date would be a different party.",
+      "successor": null
+    }
+  ],
+  "version": 1
+}

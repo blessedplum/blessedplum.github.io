@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tenancy — handle attestations</title>
+<style>
+body { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; max-width: 44rem;
+       margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; background: #fdfdfc; }
+h1 { font-size: 1.2rem; } h2 { font-size: 1rem; }
+dt { font-weight: bold; } dd { margin: 0 0 .5rem 0; }
+footer { margin-top: 3rem; font-size: .85rem; color: #666; border-top: 1px solid #ddd; padding-top: 1rem; }
+a { color: #1a4d8f; }
+.sev { background: #f3f0e8; padding: .75rem 1rem; border-left: 3px solid #999; }
+</style>
+</head>
+<body>
+<h1>Handle tenancy attestations</h1>
+<p>Dated, signed statements of when each handle below was operated by us. Anything appearing under a handle outside its stated window is a different party.</p>
+<ul>
+<li><a href="/tenancy/x.com-1cursedplum/">1cursedplum on x.com</a> — 2026-07 — 2026-07 (severing)</li>
+<li><a href="/tenancy/pinterest.com-cursedplum/">cursedplum on pinterest.com</a> — 2026-07 — 2026-07 (severing)</li>
+<li><a href="/tenancy/substack.com-cursedplum/">cursedplum on substack.com</a> — 2026-07 — present (currently held) (severing)</li>
+<li><a href="/tenancy/gumroad.com-cursedplum/">cursedplum on gumroad.com</a> — 2026-07 — present (currently held) (severing)</li>
+</ul>
+<footer>
+<p>Attestor: blessedplum. Canonical machine-readable file:
+<a href="/tenancy/attestations.json">/tenancy/attestations.json</a>
+(detached signature: <a href="/tenancy/attestations.json.sig">.sig</a>) —
+verification key: <a href="/tenancy/pubkey">/tenancy/pubkey</a>.
+Discovery: <a href="/.well-known/tenancy.json">/.well-known/tenancy.json</a>.</p>
+<p>A tenancy attestation adds the missing time coordinate to a handle:
+a URL names whoever holds the handle <em>now</em>, but references were written
+<em>then</em>. These records state, with dates, when a handle was ours —
+and that outside the stated window it belongs to someone else.</p>
+</footer>
+</body>
+</html>
