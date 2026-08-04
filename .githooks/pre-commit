@@ -1,0 +1,3 @@
+#!/bin/sh
+# Credential guard only. Secrets never touch disk or commits (GOVERNANCE.md 1.3).
+exec node .githooks/credential-precommit.mjs
