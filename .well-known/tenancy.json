@@ -1,4 +1,30 @@
 {
+  "amendments": [
+    {
+      "action": "withdrawn",
+      "note": "The record issued 2026-07-30 stated that this handle had since been released. That was inferred from our rename, not observed. Checked on 2026-07-31, the path still resolved and served our own renamed account, so both halves of the claim were wrong: the handle was not released, and what appeared under it was the same party, not an unrelated one. The record is withdrawn rather than reworded. The platform binds the old path to our current account, which is not severance, and we are not willing to publish it as forwarding.",
+      "on": "2026-07-31",
+      "subject": "pinterest.com/cursedplum"
+    },
+    {
+      "action": "amended",
+      "note": "The claim that the handle had been released is replaced by what can be observed from outside: we no longer publish under it, and it did not resolve when this attestation was issued. Platforms commonly reserve handles for a period after an account is vacated, so release was not ours to assert.",
+      "on": "2026-07-31",
+      "subject": "x.com/1cursedplum"
+    },
+    {
+      "action": "amended",
+      "note": "Closed with an end date. The storefront was renamed and the old subdomain no longer resolves; whether the handle is available to others is not visible from the account that held it, so this record no longer claims it. A separate open record was added for gumroad.com/blessedplum.",
+      "on": "2026-07-31",
+      "subject": "gumroad.com/cursedplum"
+    },
+    {
+      "action": "method",
+      "note": "The word released appeared in the first published set for three handles and had been inferred from our rebrand rather than observed on any platform. Records now assert only what a reader could check from outside: the window we operated a handle, that we no longer publish under it, and nothing about who controls it now.",
+      "on": "2026-07-31",
+      "subject": "all records"
+    }
+  ],
   "attestor": {
     "name": "blessedplum",
     "pubkey_url": "/tenancy/pubkey"
@@ -9,23 +35,11 @@
       "disposition": "severing",
       "end": "2026-07",
       "handle": "1cursedplum",
-      "issued": "2026-07-30",
+      "issued": "2026-07-31",
       "platform": "x.com",
       "precision": "month",
       "start": "2026-07",
-      "statement": "The account at x.com/1cursedplum was operated by us during the window given, to month precision. The handle has since been released. Anything appearing under this handle outside that window is a different, unrelated party. References written during the window refer to our tenancy; references resolving today may not.",
-      "successor": null
-    },
-    {
-      "canonical_url": "https://pinterest.com/cursedplum",
-      "disposition": "severing",
-      "end": "2026-07",
-      "handle": "cursedplum",
-      "issued": "2026-07-30",
-      "platform": "pinterest.com",
-      "precision": "month",
-      "start": "2026-07",
-      "statement": "The account at pinterest.com/cursedplum was operated by us during the window given, to month precision. The handle has since been released. Anything appearing under this handle outside that window is a different, unrelated party. References written during the window refer to our tenancy; references resolving today may not.",
+      "statement": "The account at x.com/1cursedplum was operated by us during the window given, to month precision. We no longer publish under this handle, and it did not resolve when this attestation was issued. We make no claim about who controls it now or may control it later. References written during the window refer to our tenancy; references resolving today may not, and anything appearing under this handle outside the window given is not our work.",
       "successor": null
     },
     {
@@ -43,14 +57,34 @@
     {
       "canonical_url": "https://cursedplum.gumroad.com",
       "disposition": "severing",
-      "end": null,
+      "end": "2026-07",
       "handle": "cursedplum",
-      "issued": "2026-07-30",
+      "issued": "2026-07-31",
       "platform": "gumroad.com",
       "precision": "month",
       "start": "2026-07",
-      "statement": "The storefront at cursedplum.gumroad.com has been operated by us since the start date given, to month precision, and is currently held (no products listed). If the handle is ever released, this record will be amended with an end date; anything appearing under it after such an end date would be a different party.",
+      "statement": "The storefront at cursedplum.gumroad.com was operated by us during the window given, to month precision. We no longer publish under this handle, and it did not resolve when this attestation was issued. We make no claim about whether the handle is available or who may hold it later. References written during the window refer to our tenancy; references resolving today may not, and anything appearing under this handle outside the window given is not our work.",
       "successor": null
+    },
+    {
+      "canonical_url": "https://blessedplum.gumroad.com",
+      "disposition": "severing",
+      "end": null,
+      "handle": "blessedplum",
+      "issued": "2026-07-31",
+      "platform": "gumroad.com",
+      "precision": "month",
+      "start": "2026-07",
+      "statement": "The storefront at blessedplum.gumroad.com has been operated by us since the start date given, to month precision, and is currently held. If the handle is ever released, this record will be amended with an end date; anything appearing under it after such an end date would be a different party.",
+      "successor": null
+    }
+  ],
+  "tombstones": [
+    {
+      "note": "A tenancy record was published at this path on 2026-07-30 and withdrawn on 2026-07-31. It stated that the handle had since been released and that anything appearing under it outside our window was an unrelated party. Both halves were wrong: checked on 2026-07-31, the path still resolved and served our own renamed account, so the handle was held, by us. The record was withdrawn rather than reworded, because the platform binds the old path to our current account and we will not publish that as a forwarding pointer. This page stands where the record stood so that a citation written while it was live resolves to an explanation instead of a 404.",
+      "on": "2026-07-31",
+      "slug": "pinterest.com-cursedplum",
+      "subject": "pinterest.com/cursedplum"
     }
   ],
   "version": 1
